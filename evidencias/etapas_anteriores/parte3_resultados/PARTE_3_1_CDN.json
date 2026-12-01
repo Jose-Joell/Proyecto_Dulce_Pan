@@ -1,0 +1,72 @@
+{
+  "comando": "node qa/run.js --only=CDN-01,CDN-02,CDN-03 --out=PARTE_3_1_CDN",
+  "fecha": "2026-11-30T20:42:43.613Z",
+  "reloj": "2026-11-30T10:00:00-04:00",
+  "zona": "America/Santo_Domingo",
+  "versiones": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "playwrightVia": "require(\"playwright\")",
+    "chromium": "157.0.8103.78"
+  },
+  "aplicacion": {
+    "url": "file:///home/claude/p24/DulcePan_trabajo/dulcepan/index.html",
+    "esOriginal": true
+  },
+  "integridad": {
+    "ok": true,
+    "inicio": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    },
+    "fin": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    }
+  },
+  "conteo": {
+    "REGRESIÓN APROBADA": 3
+  },
+  "resultados": [
+    {
+      "id": "CDN-01",
+      "tipo": "REG",
+      "titulo": "Carga inicial sin errores: título, rol por defecto «Don Rafael · Dueño», 7 pestañas",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; l. 6, 517-527; A.B.1",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "título «DulcePan Gestión»; rol por defecto dueno «Don Rafael · Dueño»; pestañas (7): dash=Resumen, caja=Caja, delivery=Pedidos, inv=Inventario, cli=Clientes, rpt=Reportes, req=Requerimientos; activa: dash; pageerror=0; console.error=0; bloqueos de fuentes registrados=1",
+      "ms": 339
+    },
+    {
+      "id": "CDN-02",
+      "tipo": "REG",
+      "titulo": "Sin peticiones de red inesperadas: la única URL externa es la hoja de Google Fonts",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; l. 7",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "peticiones totales=2 (no externas: 1); URLs externas=1: https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap; hosts fuera de fonts.googleapis.com=0; hoja bloqueada a propósito=1 (los archivos gstatic que la hoja cargaría no pueden observarse con las fuentes bloqueadas)",
+      "ms": 809
+    },
+    {
+      "id": "CDN-03",
+      "tipo": "REG",
+      "titulo": "Matriz de roles: cada rol muestra exactamente sus pestañas y cada pestaña renderiza sin error",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; l. 505; A.D.1 #2",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "6 roles; pageerror=0; console.error=0\ndueno: nav=[dash,caja,delivery,inv,cli,rpt,req] vistas(chars)=dash:1971 caja:1174 delivery:1299 inv:2263 cli:1097 rpt:638 req:1898\ncajera: nav=[caja,delivery,inv,cli] vistas(chars)=caja:1174 delivery:1299 inv:2263 cli:1097\nrep:Jhonny: sin botones de nav (por diseño, 1 pestaña); vista=ruta (411 chars)\nrep:Yeison: sin botones de nav (por diseño, 1 pestaña); vista=ruta (415 chars)\ncontador: sin botones de nav (por diseño, 1 pestaña); vista=rpt (638 chars)\ncliente: sin botones de nav (por diseño, 1 pestaña); vista=pedir (1445 chars)",
+      "ms": 1520
+    }
+  ]
+}

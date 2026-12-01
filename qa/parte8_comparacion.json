@@ -1,0 +1,77 @@
+{
+  "estatico": {
+    "id": {
+      "original": 27,
+      "final": 28,
+      "faltanEnFinal": [],
+      "nuevosEnFinal": [
+        "crumb"
+      ]
+    },
+    "data-act": {
+      "original": 23,
+      "final": 23,
+      "faltanEnFinal": [],
+      "nuevosEnFinal": []
+    },
+    "data-in": {
+      "original": 21,
+      "final": 21,
+      "faltanEnFinal": [],
+      "nuevosEnFinal": []
+    },
+    "KEY": {
+      "original": 1,
+      "final": 1,
+      "faltanEnFinal": [],
+      "nuevosEnFinal": []
+    }
+  },
+  "ejecucion": {
+    "original": {
+      "DSH-04 alertas visibles": "Atención ahora Urgente Pedido DP-1071 atrasado (52 min) · Villa Mella Urgente Tres leches (porción) agotado en Villa Mella Las transferencias sugeridas entre sucursales están en Inventario.",
+      "RPT-06 reporte hoy": "Ventas (ITBIS incluido) RD$ 2,386 ITBIS (18%) RD$ 364 Venta neta sin ITBIS RD$ 2,022 Utilidad bruta RD$ 1,342Merma: RD$ 0 Delivery cobrado (aparte) RD$ 0 Cierre de caja por sucursal SUCURSAL TICKETS VENTAS EFECTIVO ESPERADO Naco 5 RD$ 706 RD$ 80 Villa Mella 4 RD$ 975 RD$ 785 Herrera 3 RD$ 705 RD$ 705 Por forma de pago PAGO TICKETS MONTO Efectivo 6 RD$ 1,570 Tarjeta 4 RD$ 676 Transferencia 2 RD$ 140 ",
+      "INV-07": {
+        "moves": 60,
+        "qtyMin": 2,
+        "qtyMax": 61
+      },
+      "CLI-07": {
+        "antes": 8,
+        "despues": 9,
+        "aviso": "Cliente guardado"
+      },
+      "CLI-08": {
+        "antes": 8,
+        "despues": 9,
+        "aviso": "Cliente guardado"
+      }
+    },
+    "final": {
+      "DSH-04 alertas visibles": "Atención ahora Urgente Pedido DP-1071 atrasado (52 min) · Villa Mella Urgente Tres leches (porción) agotado en Villa Mella Las transferencias sugeridas entre sucursales están en Inventario.",
+      "RPT-06 reporte hoy": "Ventas (ITBIS incluido) RD$ 2,386 ITBIS (18%) RD$ 364 Venta neta sin ITBIS RD$ 2,022 Utilidad bruta RD$ 1,342 Merma: RD$ 0 Delivery cobrado (aparte) RD$ 0 Cierre de caja por sucursal SUCURSAL TICKETS VENTAS EFECTIVO ESPERADO Naco 5 RD$ 706 RD$ 80 Villa Mella 4 RD$ 975 RD$ 785 Herrera 3 RD$ 705 RD$ 705 Por forma de pago PAGO TICKETS MONTO Efectivo 6 RD$ 1,570 Tarjeta 4 RD$ 676 Transferencia 2 RD$ 140 ",
+      "INV-07": {
+        "moves": 60,
+        "qtyMin": 2,
+        "qtyMax": 61
+      },
+      "CLI-07": {
+        "antes": 8,
+        "despues": 9,
+        "aviso": "Cliente guardado"
+      },
+      "CLI-08": {
+        "antes": 8,
+        "despues": 9,
+        "aviso": "Cliente guardado"
+      }
+    }
+  },
+  "coinciden": {
+    "DSH-04 alertas visibles": true,
+    "RPT-06 reporte hoy": false,
+    "INV-07": true,
+    "CLI-07": true,
+    "CLI-08": true
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "comando": "node qa/run.js --only=RES-01,RES-02,RES-03,RES-04,ACC-01,ACC-02,ACC-03,ACC-04,ACC-05,ACC-06,ACC-07,ACC-09,LEN-01,LEN-02,LEN-03,LEN-04 --out=CIERRE_PARTE7_REDISENO --results-dir=/home/claude/cierre/qa_run/DulcePan_trabajo/qa/results_cierre",
+  "fecha": "2026-12-01T07:30:41.929Z",
+  "reloj": "2026-11-30T10:00:00-04:00",
+  "zona": "America/Santo_Domingo",
+  "versiones": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "playwrightVia": "require(\"playwright\")",
+    "chromium": "158.0.8127.36"
+  },
+  "aplicacion": {
+    "url": "file:///home/claude/cierre/qa_run/DulcePan_trabajo/qa/work/rediseno/index.html",
+    "esOriginal": false
+  },
+  "integridad": {
+    "ok": true,
+    "inicio": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    },
+    "fin": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    }
+  },
+  "conteo": {
+    "REGRESIÓN APROBADA": 5,
+    "DEFECTO NO REPRODUCIDO": 2,
+    "DEFECTO REPRODUCIDO": 6,
+    "FALLO DE REGRESIÓN": 1,
+    "OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN": 2
+  },
+  "resultados": [
+    {
+      "id": "RES-01",
+      "tipo": "REG",
+      "titulo": "Sin desbordamiento horizontal (375/768/1280, carrito y modales)",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "60 comprobaciones en 375, 768 y 1280 px (15 vistas, Caja con carrito y 4 modales por ancho); sin desbordamiento horizontal",
+      "ms": 5557
+    },
+    {
+      "id": "RES-02",
+      "tipo": "REG",
+      "titulo": "Controles clave operables a 375 px",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "375 px con eventos táctiles emulados: 7 pestañas, agregar y Cobrar (venta +1), cerrar recibo, abrir y cerrar Datos",
+      "ms": 1050
+    },
+    {
+      "id": "RES-03",
+      "tipo": "DEF",
+      "titulo": "KPI: valor y subtítulo en líneas distintas",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO NO REPRODUCIDO",
+      "detalle": "6 KPI con subtítulo a 1280 px: valor y subtítulo en líneas distintas",
+      "ms": 375
+    },
+    {
+      "id": "RES-04",
+      "tipo": "DEF",
+      "titulo": "Importes RD$ sin partirse",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO NO REPRODUCIDO",
+      "detalle": "406 importes medidos en 15 vistas a 375 y 1280 px; ninguno partido (no incluye botones de modales ni texto de <option>)",
+      "ms": 2183
+    },
+    {
+      "id": "ACC-01",
+      "tipo": "DEF",
+      "titulo": "Controles con nombre accesible (aproximación DOM)",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "sin nombre=31; solo placeholder/title=6; lista: caja:select[data-in=custId], caja:select[data-in=pay], caja:input[data-in=cashIn], cli:input#ncN, cli:input#ncP, cli:input#ncA, cli:select#ncS, rpt:textarea#csv, pedir:select[data-in=cSector], pedir:input[data-in=cAddr], pedir:select[data-in=cPay], caja-domicilio:select[data-in=custId], caja-domicilio:input[data-in=dName], caja-domicilio:input[data-in=dPhone], caja-domicilio:input[data-in=dAddr], caja-domicilio:select[data-in=dSector], caja-domicilio:select[data-in=dDriver], caja-domicilio:select[data-in=pay], modal Datos:select[data-in=custId], modal Datos:select[data-in=pay], modal Datos:input[data-in=cashIn], modal Movimiento:select#mvT, modal Movimiento:select#mvP, modal Movimiento:select#mvB, modal Movimiento:select#mvTo, modal Movimiento:input#mvQ, modal Movimiento:select#mvR, modal Cancelar pedido:select#cr, modal Recibo:select[data-",
+      "ms": 1870
+    },
+    {
+      "id": "ACC-02",
+      "tipo": "DEF",
+      "titulo": "Modal: etiqueta, foco inicial, Tab atrapado y foco devuelto",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "aria-labelledby=null; foco inicial dentro=false; pulsaciones de Tab con foco fuera=9/12; foco devuelto al botón=false",
+      "ms": 268
+    },
+    {
+      "id": "ACC-03",
+      "tipo": "REG",
+      "titulo": "Escape cierra el modal",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "Escape cierra los 4 modales",
+      "ms": 662
+    },
+    {
+      "id": "ACC-04",
+      "tipo": "DEF",
+      "titulo": "Semántica: h1, nav, pestaña activa, chips, enlace saltar",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "h1=0; nav con etiqueta=false; pestaña activa con aria-current/selected=false; chips con aria-pressed=0/5; enlace saltar=false; <main>=true; lang=es",
+      "ms": 255
+    },
+    {
+      "id": "ACC-05",
+      "tipo": "DEF",
+      "titulo": "El refresco de 30 s conserva el foco de un botón",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "foco antes=BUTTON[adv=1068]; tras 31 s simulados=BODY",
+      "ms": 233
+    },
+    {
+      "id": "ACC-06",
+      "tipo": "REG",
+      "titulo": "Teclado: Tab, Enter/Espacio y foco visible",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "FALLO DE REGRESIÓN",
+      "detalle": "sin indicador visible: BODY",
+      "ms": 165
+    },
+    {
+      "id": "ACC-07",
+      "tipo": "REG",
+      "titulo": "prefers-reduced-motion: sin transición del aviso",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "transición del aviso: normal=opacity/0.2s; con prefers-reduced-motion=none/0s",
+      "ms": 219
+    },
+    {
+      "id": "ACC-09",
+      "tipo": "REG",
+      "titulo": "prefers-color-scheme dark: vistas sin error ni desborde (opcional)",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "con prefers-color-scheme:dark las 15 vistas cargan sin errores ni desborde; fondo rgb(245, 243, 239) → rgb(245, 243, 239) (la Etapa 4 retiró el cambio automático)",
+      "ms": 1189
+    },
+    {
+      "id": "LEN-01",
+      "tipo": "DEF",
+      "titulo": "Sin lenguaje fiscal en la interfaz",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "lenguaje fiscal (4): rpt: «rtes y cierre fiscal» | rpt: «12 facturas. Copia y » | csv: «fecha,hora,factura,sucursal,» | req: «l para cierre fiscal con ITBIS»",
+      "ms": 1257
+    },
+    {
+      "id": "LEN-02",
+      "tipo": "DEF",
+      "titulo": "Sin afirmaciones de notificación automática o datos compartidos",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "afirmaciones (3): delivery: «Se avisa al cliente en cada cambio de estado» | delivery: «Mensajes enviados al cliente» | ruta: «Tus datos se guardan en este teléfono»",
+      "ms": 1385
+    },
+    {
+      "id": "LEN-03",
+      "tipo": "DEF",
+      "titulo": "README sin NCF/factura fiscal como objetivo",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": true,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN",
+      "observacion": "reproducida",
+      "detalle": "README del prototipo original: l.43 «3. Impresión de facturas con comprobante fiscal (NCF).»",
+      "ms": 1
+    },
+    {
+      "id": "LEN-04",
+      "tipo": "DEF",
+      "titulo": "Pestaña Requerimientos frente al Maestro §9",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": true,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN",
+      "observacion": "reproducida",
+      "detalle": "la pestaña sigue presente: 17 filas (12 RF); 14 marcadas «Hecho…»; DEC-26 la sitúa en documentación",
+      "ms": 238
+    }
+  ]
+}

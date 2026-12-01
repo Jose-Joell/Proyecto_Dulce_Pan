@@ -1,0 +1,61 @@
+{
+  "comando": "node qa/run.js --only=ACC-01,ACC-06 --out=CIERRE_PARTE7_ACC01_ACC06_corregidos --results-dir=/home/claude/cierre/qa_run/DulcePan_trabajo/qa/results_cierre",
+  "fecha": "2026-12-01T07:32:50.553Z",
+  "reloj": "2026-11-30T10:00:00-04:00",
+  "zona": "America/Santo_Domingo",
+  "versiones": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "playwrightVia": "require(\"playwright\")",
+    "chromium": "158.0.8127.36"
+  },
+  "aplicacion": {
+    "url": "file:///home/claude/cierre/qa_run/DulcePan_trabajo/qa/work/rediseno/index.html",
+    "esOriginal": false
+  },
+  "integridad": {
+    "ok": true,
+    "inicio": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    },
+    "fin": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    }
+  },
+  "conteo": {
+    "DEFECTO REPRODUCIDO": 1,
+    "REGRESIÓN APROBADA": 1
+  },
+  "resultados": [
+    {
+      "id": "ACC-01",
+      "tipo": "DEF",
+      "titulo": "Controles con nombre accesible (aproximación DOM)",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "sin nombre=25; solo placeholder/title=4; lista: caja:select[data-in=custId], caja:select[data-in=pay], caja:input[data-in=cashIn], cli:input#ncN, cli:input#ncP, cli:input#ncA, cli:select#ncS, rpt:textarea#csv, pedir:select[data-in=cSector], pedir:input[data-in=cAddr], pedir:select[data-in=cPay], caja-domicilio:select[data-in=custId], caja-domicilio:input[data-in=dName], caja-domicilio:input[data-in=dPhone], caja-domicilio:input[data-in=dAddr], caja-domicilio:select[data-in=dSector], caja-domicilio:select[data-in=dDriver], caja-domicilio:select[data-in=pay], modal Movimiento:select#mvT, modal Movimiento:select#mvP, modal Movimiento:select#mvB, modal Movimiento:select#mvTo, modal Movimiento:input#mvQ, modal Movimiento:select#mvR, modal Cancelar pedido:select#cr · respaldo: caja:input#q[data-in=search], cli:input[data-in=custQ], pedir:input[data-in=trackCode], caja-domicilio:input#q[data-in",
+      "ms": 2115
+    },
+    {
+      "id": "ACC-06",
+      "tipo": "REG",
+      "titulo": "Teclado: Tab, Enter/Espacio y foco visible",
+      "archivo": "responsive-a11y.test.js",
+      "fuente": "Plan §9.5",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "14 pulsaciones de Tab: dash → caja → delivery → inv → cli → rpt → req → roleSel → brSel → openData → noteOff → prodSort → DIV → BODY; todos con indicador (outline o sombra); Enter y Espacio activan pestañas. Observación: tras activar una pestaña el foco queda en BODY",
+      "ms": 257
+    }
+  ]
+}

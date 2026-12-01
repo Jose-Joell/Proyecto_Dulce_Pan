@@ -1,0 +1,35 @@
+{
+  "sinNombre": [
+    "caja:select[data-in=custId]",
+    "caja:select[data-in=pay]",
+    "caja:input[data-in=cashIn]",
+    "cli:input#ncN",
+    "cli:input#ncP",
+    "cli:input#ncA",
+    "cli:select#ncS",
+    "rpt:textarea#csv",
+    "pedir:select[data-in=cSector]",
+    "pedir:input[data-in=cAddr]",
+    "pedir:select[data-in=cPay]",
+    "caja-domicilio:select[data-in=custId]",
+    "caja-domicilio:input[data-in=dName]",
+    "caja-domicilio:input[data-in=dPhone]",
+    "caja-domicilio:input[data-in=dAddr]",
+    "caja-domicilio:select[data-in=dSector]",
+    "caja-domicilio:select[data-in=dDriver]",
+    "caja-domicilio:select[data-in=pay]",
+    "modal Movimiento:select#mvT",
+    "modal Movimiento:select#mvP",
+    "modal Movimiento:select#mvB",
+    "modal Movimiento:select#mvTo",
+    "modal Movimiento:input#mvQ",
+    "modal Movimiento:select#mvR",
+    "modal Cancelar pedido:select#cr"
+  ],
+  "soloPlaceholderOTitle": [
+    "caja:input#q[data-in=search]",
+    "cli:input[data-in=custQ]",
+    "pedir:input[data-in=trackCode]",
+    "caja-domicilio:input#q[data-in=search]"
+  ]
+}

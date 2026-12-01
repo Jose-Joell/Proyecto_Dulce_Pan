@@ -1,0 +1,197 @@
+{
+  "comando": "node qa/run.js --only=CDN-01,CDN-02,CDN-03,CDN-04,CDN-05,CDN-06,CDN-07,CDN-08,CDN-09,CDN-10,CDN-11,CDN-12,CDN-13 --out=TEMA_CDN --results-dir=/home/claude/cierre/qa_run/DulcePan_trabajo/qa/results_cierre",
+  "fecha": "2026-12-01T13:16:42.819Z",
+  "reloj": "2026-11-30T10:00:00-04:00",
+  "zona": "America/Santo_Domingo",
+  "versiones": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "playwrightVia": "require(\"playwright\")",
+    "chromium": "158.0.8127.36"
+  },
+  "aplicacion": {
+    "url": "file:///home/claude/cierre/qa_run/DulcePan_trabajo/qa/work/tema/index.html",
+    "esOriginal": false
+  },
+  "integridad": {
+    "ok": true,
+    "inicio": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    },
+    "fin": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    }
+  },
+  "conteo": {
+    "REGRESIÓN APROBADA": 8,
+    "FALLO DE REGRESIÓN": 1,
+    "DEFECTO REPRODUCIDO": 2,
+    "OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN": 2
+  },
+  "resultados": [
+    {
+      "id": "CDN-01",
+      "tipo": "REG",
+      "titulo": "Carga inicial sin errores: título, rol por defecto «Don Rafael · Dueño», 7 pestañas",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; l. 6, 517-527; A.B.1",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "título «DulcePan Gestión»; rol por defecto dueno «Don Rafael · Dueño»; pestañas (7): dash=Resumen, caja=Caja, delivery=Pedidos, inv=Inventario, cli=Clientes, rpt=Reportes, req=Requerimientos; activa: dash; pageerror=0; console.error=0; bloqueos de fuentes registrados=0",
+      "ms": 363
+    },
+    {
+      "id": "CDN-02",
+      "tipo": "REG",
+      "titulo": "Sin peticiones de red inesperadas: la única URL externa es la hoja de Google Fonts",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; l. 7",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "FALLO DE REGRESIÓN",
+      "detalle": "hosts externos observados: []",
+      "ms": 784
+    },
+    {
+      "id": "CDN-03",
+      "tipo": "REG",
+      "titulo": "Matriz de roles: cada rol muestra exactamente sus pestañas y cada pestaña renderiza sin error",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; l. 505; A.D.1 #2",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "6 roles; pageerror=0; console.error=0\ndueno: nav=[dash,caja,delivery,inv,cli,rpt,req] vistas(chars)=dash:2033 caja:1222 delivery:1301 inv:2321 cli:1144 rpt:694 req:1979\ncajera: nav=[caja,delivery,inv,cli] vistas(chars)=caja:1222 delivery:1301 inv:2321 cli:1144\nrep:Jhonny: sin botones de nav (por diseño, 1 pestaña); vista=ruta (461 chars)\nrep:Yeison: sin botones de nav (por diseño, 1 pestaña); vista=ruta (465 chars)\ncontador: sin botones de nav (por diseño, 1 pestaña); vista=rpt (694 chars)\ncliente: sin botones de nav (por diseño, 1 pestaña); vista=pedir (1516 chars)",
+      "ms": 1501
+    },
+    {
+      "id": "CDN-04",
+      "tipo": "REG",
+      "titulo": "Cambiar de rol abre su primera pestaña; rol y pestaña persisten tras recargar",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; IN.role, render (l. 517, 610)",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "cambio de rol → primera pestaña en 6 roles (desde dueño/Reportes)\ndueno: tras recargar rol=dueno pestaña=req\ncajera: tras recargar rol=cajera pestaña=cli\nrep:Jhonny: tras recargar rol=rep:Jhonny pestaña=ruta\nrep:Yeison: tras recargar rol=rep:Yeison pestaña=ruta\ncontador: tras recargar rol=contador pestaña=rpt\ncliente: tras recargar rol=cliente pestaña=pedir",
+      "ms": 2194
+    },
+    {
+      "id": "CDN-05",
+      "tipo": "REG",
+      "titulo": "nav vacío en roles de una sola pestaña; #brWrap visible solo en Resumen, Pedidos y Reportes",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; render (l. 517-527)",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "15 combinaciones rol/pestaña; #nav sin hijos en los 4 roles de una pestaña; #brWrap visible solo en dash, delivery, rpt\ndueno/dash: nav hijos=7; brWrap hidden=false\ndueno/caja: nav hijos=7; brWrap hidden=true\ndueno/delivery: nav hijos=7; brWrap hidden=false\ndueno/inv: nav hijos=7; brWrap hidden=true\ndueno/cli: nav hijos=7; brWrap hidden=true\ndueno/rpt: nav hijos=7; brWrap hidden=false\ndueno/req: nav hijos=7; brWrap hidden=true\ncajera/caja: nav hijos=4; brWrap hidden=true\ncajera/delivery: nav hijos=4; brWrap hidden=false\ncajera/inv: nav hijos=4; brWrap hidden=true\ncajera/cli: nav hijos=4; brWrap hidden=true\nrep:Jhonny/ruta: nav hijos=0; brWrap hidden=true\nrep:Yeison/ruta: nav hijos=0; brWrap hidden=true\ncontador/rpt: nav hijos=0; brWrap hidden=false\ncliente/pedir: nav hijos=0; brWrap hidden=true",
+      "ms": 1074
+    },
+    {
+      "id": "CDN-06",
+      "tipo": "REG",
+      "titulo": "Datos → «Restaurar datos de ejemplo»: doble confirmación y restauración de la semilla",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; openData, resetDo (l. 537, 599)",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "venta previa: ventas=1851; 1.er clic → «Confirmar: Restaurar datos de ejemplo», estado idéntico; 2.º clic → productos=23, clientes=8, pedidos=40, ventas=1850 (=1851−1); aviso «Datos de ejemplo restaurados»",
+      "ms": 754
+    },
+    {
+      "id": "CDN-07",
+      "tipo": "REG",
+      "titulo": "Datos → «Empezar limpio»: 0 ventas/clientes/pedidos, 23 productos; vistas sin error; aviso del portal",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; seed(true), vPedir (l. 138, 490)",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "estado: ventas=0, clientes=0, pedidos=0, productos=23; aviso «Sistema limpio»\nportal: «Esta vista usa a la clienta de ejemplo Sra. Pérez. Restaura los datos de ejemplo desde el botón Datos.»\nrecorrido de 6 roles y 15 vistas (7+4+1+1+1+1): 0 pageerror, 0 console.error",
+      "ms": 1042
+    },
+    {
+      "id": "CDN-08",
+      "tipo": "REG",
+      "titulo": "Aviso «Datos de ejemplo…» visible en cada carga y «Entendido» lo oculta hasta recargar",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; banner, U.noteOff (l. 508)",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "visible al cargar → «Entendido» lo oculta (también tras cambiar rol/pestaña) → reaparece tras recargar y en una carga nueva",
+      "ms": 795
+    },
+    {
+      "id": "CDN-09",
+      "tipo": "REG",
+      "titulo": "setItem forzado a fallar muestra «No se pudo guardar…» y el aviso se retira al recuperarse",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; save (l. 207); A.D.1 #23",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "carga: 0 intentos de guardado; sin aviso de fallo\ncon setItem fallando: intentos=2 (clave dulcepan.v1); nada guardado; Caja renderizada tras el 1.er fallo; avisos de fallo=1 tras ambos\ntexto de #banner durante el fallo: «No se pudo guardar en este navegador. Los cambios se perderán al cerrar. Datos de ejemplo guardados solo en este navegador. Cambia la Vista para ver cada rol. Botón Datos para restaurar o empezar limpio. Entendido»\ntras restaurar setItem y antes de otra acción: avisos de fallo=1 (observación)\ntras el siguiente guardado: avisos de fallo=0; aviso de datos de ejemplo presente; guardado ui.role=cajera, ui.tab=cli\npageerror=0; console.error=0",
+      "ms": 457
+    },
+    {
+      "id": "CDN-10",
+      "tipo": "DEF",
+      "titulo": "Estado parcial {v:1,branches:[],products:[]}: la app debe arrancar utilizable",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; H-08; load (l. 205); A.D.1 #24",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "Esperado: sin pageerror y #view con contenido. Observado: pageerror=[\"Cannot read properties of undefined (reading 'role')\"]; console.error=0; #view=0 caracteres; botones de #nav=0; opciones de #roleSel=0",
+      "ms": 911
+    },
+    {
+      "id": "CDN-11",
+      "tipo": "DEF",
+      "titulo": "Dos pestañas: A vende y B vende; deben persistir 2 ventas nuevas",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; H-08, F-4; A.D.1 #22",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "Esperado: 2 ventas nuevas persistidas. Observado: base=1850 ventas; tras A=1851; tras B=1851; nuevas persistidas=1 (tras recargar A=1); id venta A=1851, id venta B=1851; registro de venta A presente al final=false; producto p01 en b1: stock 39 → 38 → 38; pageerror=0; console.error=0",
+      "ms": 953
+    },
+    {
+      "id": "CDN-12",
+      "tipo": "DEF",
+      "titulo": "La carga inicial persiste la semilla",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; F-4; A.D.1 #1; ningún documento aprobado lo exige",
+      "porConfirmar": true,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN",
+      "observacion": "reproducida",
+      "detalle": "Esperado (por confirmar): semilla persistida en la carga. Observado: getItem tras goto=null; 1 s después=null; tras la primera acción=estado v=1 guardado; pageerror=0; console.error=0",
+      "ms": 1316
+    },
+    {
+      "id": "CDN-13",
+      "tipo": "DEF",
+      "titulo": "Un estado con v distinto de 1 no debe sobrescribirse en silencio al primer guardado",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; F-4; load y save (l. 205-207)",
+      "porConfirmar": true,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN",
+      "observacion": "reproducida",
+      "detalle": "Esperado (por confirmar): valor original conservado o respaldado. Observado: antes de la acción: valor v=2 intacto; después: dulcepan.v1 tiene v=1, igual al original=false; claves en localStorage=[\"dulcepan.v1\"]; claves con la marca original=[]; #banner antes=«Datos de ejemplo guardados solo en este navegador. Cambia la Vista para ver cada rol. Botón Datos para restaurar o empezar limpio. Entendido»; #banner después=«Datos de ejemplo guardados solo en este navegador. Cambia la Vista para ver cada rol. Botón Datos para restaurar o empezar limpio. Entendido»; #toast=«»; #modal=«»; pageerror=0; console.error=0",
+      "ms": 315
+    }
+  ]
+}

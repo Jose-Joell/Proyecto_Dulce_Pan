@@ -1,0 +1,48 @@
+{
+  "comando": "node qa/run.js --only=CDN-09 --out=PARTE_3_3_CDN09",
+  "fecha": "2026-11-30T21:05:49.048Z",
+  "reloj": "2026-11-30T10:00:00-04:00",
+  "zona": "America/Santo_Domingo",
+  "versiones": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "playwrightVia": "require(\"playwright\")",
+    "chromium": "158.0.8127.36"
+  },
+  "aplicacion": {
+    "url": "file:///home/claude/insp_cdn08.MxWg/x/DulcePan_trabajo/dulcepan/index.html",
+    "esOriginal": true
+  },
+  "integridad": {
+    "ok": true,
+    "inicio": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    },
+    "fin": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    }
+  },
+  "conteo": {
+    "REGRESIÓN APROBADA": 1
+  },
+  "resultados": [
+    {
+      "id": "CDN-09",
+      "tipo": "REG",
+      "titulo": "setItem forzado a fallar muestra «No se pudo guardar…» y el aviso se retira al recuperarse",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; save (l. 207); A.D.1 #23",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "REGRESIÓN APROBADA",
+      "detalle": "carga: 0 intentos de guardado; sin aviso de fallo\ncon setItem fallando: intentos=2 (clave dulcepan.v1); nada guardado; Caja renderizada tras el 1.er fallo; avisos de fallo=1 tras ambos\ntexto de #banner durante el fallo: «No se pudo guardar en este navegador. Los cambios se perderán al cerrar. Datos de ejemplo guardados solo en este navegador. Cambia la Vista para ver cada rol. Botón Datos para restaurar o empezar limpio. Entendido»\ntras restaurar setItem y antes de otra acción: avisos de fallo=1 (observación)\ntras el siguiente guardado: avisos de fallo=0; aviso de datos de ejemplo presente; guardado ui.role=cajera, ui.tab=cli\npageerror=0; console.error=0",
+      "ms": 753
+    }
+  ]
+}

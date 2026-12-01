@@ -1,0 +1,126 @@
+RESULTADOS HISTÓRICOS DE LA PARTE 6. Solo referencia para conocer qué se ejecutó y preservar hallazgos.
+
+
+===== RESULTADO ORIGINAL: DulcePan_trabajo/qa/results/PARTE_6_A_INVENTARIO.md =====
+
+# Resultados PARTE_6_A_INVENTARIO
+
+Comando: `node qa/run.js --only=INV-01,INV-02,INV-03,INV-04,INV-05,INV-06,INV-07 --out=PARTE_6_A_INVENTARIO --results-dir=/tmp/r2`
+Fecha: 2026-12-01T02:42:33.453Z · Reloj: 2026-11-30T10:00:00-04:00 · Zona: America/Santo_Domingo
+Versiones: Node v20.20.2 · Playwright 1.56.1 · Chromium 141.0.7390.37
+Integridad: sin cambios
+
+| Etiqueta | Casos |
+|---|---:|
+| REGRESIÓN APROBADA | 6 |
+| OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN | 1 |
+
+| ID | Tipo | Ejecución | Etiqueta | Detalle | ms |
+|---|---|---|---|---|---:|
+| INV-01 | REG | EJECUTADA | REGRESIÓN APROBADA | p05 +15 en b2: stock 37→52; moves 0→1; toast «Movimiento guardado»; resto del stock intacto | 484 |
+| INV-02 | REG | EJECUTADA | REGRESIÓN APROBADA | merma 2×p07 en b3 (Quemado): stock 3→1; moves[0].reason=«Quemado»; resto intacto | 312 |
+| INV-03 | REG | EJECUTADA | REGRESIÓN APROBADA | 20×p01: b1 39→19, b2 180→200 (total 219 constante); moves[0] b1→b2 | 329 |
+| INV-04 | REG | EJECUTADA | REGRESIÓN APROBADA | 6/6 escenarios por interfaz: 0→«Cantidad inválida», −5→«Cantidad inválida», «.» (no numérica)→«Cantidad inválida», merma 13>3→«No hay tanto stock», b2→b2→«Elige un destino distinto», transferencia 10>0→«No hay tanto stock en el origen»; stock y moves intactos tras cada uno | 614 |
+| INV-05 | REG | EJECUTADA | REGRESIÓN APROBADA | sugerencia #0 aplicada por interfaz: 76×Pan de agua Villa Mella(180→104) → Naco(39→115); moves[0] b2→b1 qty 76 | 250 |
+| INV-06 | REG | EJECUTADA | REGRESIÓN APROBADA | píldoras: 1 Agotado / 12 Bajo / 56 OK (69 pares sucursal×producto recalculados con s<=0 / s<p.min / resto); KPI Resumen agotados=1, «12 con stock bajo» = cálculo independiente | 238 |
+| INV-07 | DEF | EJECUTADA | OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN | se perdieron movimientos: moves.length=60 tras 61 movimientos por interfaz; conservados 60 (más nuevo qty 61, más antiguo qty 2); desaparece(n) el/los movimiento(s) más antiguo(s): qty 1 | 5931 |
+
+## Observaciones pendientes de confirmación
+
+| ID | Resultado en esta ejecución |
+|---|---|
+| INV-07 | reproducida |
+
+
+===== RESULTADO ORIGINAL: DulcePan_trabajo/qa/results/PARTE_6_B_CLIENTES.md =====
+
+# Resultados PARTE_6_B_CLIENTES
+
+Comando: `node qa/run.js --only=CLI-01,CLI-02,CLI-03,CLI-04,CLI-05,CLI-06,CLI-07,CLI-08 --out=PARTE_6_B_CLIENTES --results-dir=/tmp/rb3`
+Fecha: 2026-12-01T03:30:16.744Z · Reloj: 2026-11-30T10:00:00-04:00 · Zona: America/Santo_Domingo
+Versiones: Node v20.20.2 · Playwright 1.56.1 · Chromium 141.0.7390.37
+Integridad: sin cambios
+
+| Etiqueta | Casos |
+|---|---:|
+| REGRESIÓN APROBADA | 6 |
+| OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN | 2 |
+
+| ID | Tipo | Ejecución | Etiqueta | Detalle | ms |
+|---|---|---|---|---|---:|
+| CLI-01 | REG | EJECUTADA | REGRESIÓN APROBADA | alta «Cliente QA Prueba» 809-555-0199: customers 8→9; tabla 9 filas; puntos 0; sector Piantini; toast «Cliente guardado» | 435 |
+| CLI-02 | REG | EJECUTADA | REGRESIÓN APROBADA | 3 rechazos con toast «Nombre y teléfono de 10 dígitos son obligatorios» (nombre vacío, 9 dígitos, no numérico); customers 8→8; clientes intactos | 336 |
+| CLI-03 | REG | EJECUTADA | REGRESIÓN APROBADA | «Wanda»→1 fila, «829-555-0178»→1 fila, «zzz-no-existe-999»→0 filas, limpiar→8; activeElement=custQ tras teclear en ambas búsquedas | 458 |
+| CLI-04 | REG | EJECUTADA | REGRESIÓN APROBADA | nombre con <img onerror> guardado y mostrado como texto literal (&lt;img escapado); sin diálogo, sin window.__xss, sin pageerror | 270 |
+| CLI-05 | REG | EJECUTADA | REGRESIÓN APROBADA | 8 clientes recalculados con custStats (sp/v/last desde sales): niveles {"Oro":3,"Plata":3,"Bronce":2}, inactivos 0, sin compras 1; píldoras «Última» coinciden con floor((NOW−last)/DAY) y umbral 30 d | 183 |
+| CLI-06 | REG | EJECUTADA | REGRESIÓN APROBADA | href «https://wa.me/18095550142?text=Hola%20Carmen%2C%20en%20Dulce…» = wa.me/1+dígitos(«809-555-0142»); target=_blank rel=«noopener»; 0 popups | 183 |
+| CLI-07 | DEF | EJECUTADA | OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN | se permitió el duplicado: teléfono duplicado «809-555-0142» de Carmen Pérez: customers 8→9; toast «Cliente guardado» | 297 |
+| CLI-08 | DEF | EJECUTADA | OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN | se aceptó un teléfono de 12 dígitos: alta con 12 dígitos «809555014299»: customers 8→9; toast «Cliente guardado» | 267 |
+
+## Observaciones pendientes de confirmación
+
+| ID | Resultado en esta ejecución |
+|---|---|
+| CLI-07 | reproducida |
+| CLI-08 | reproducida |
+
+
+===== RESULTADO ORIGINAL: DulcePan_trabajo/qa/results/PARTE_6_C_RESUMEN_REPORTES.md =====
+
+# Resultados PARTE_6_C_RESUMEN_REPORTES
+
+Comando: `node qa/run.js --only=DSH-01,DSH-02,DSH-03,DSH-04,RPT-01,RPT-02,RPT-03,RPT-04 --out=PARTE_6_C_RESUMEN_REPORTES --results-dir=/tmp/rc`
+Fecha: 2026-12-01T03:30:52.077Z · Reloj: 2026-11-30T10:00:00-04:00 · Zona: America/Santo_Domingo
+Versiones: Node v20.20.2 · Playwright 1.56.1 · Chromium 141.0.7390.37
+Integridad: sin cambios
+
+| Etiqueta | Casos |
+|---|---:|
+| REGRESIÓN APROBADA | 7 |
+| OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN | 1 |
+
+| ID | Tipo | Ejecución | Etiqueta | Detalle | ms |
+|---|---|---|---|---|---:|
+| DSH-01 | REG | EJECUTADA | REGRESIÓN APROBADA | 5 KPI recalculados: ventas hoy RD$ 2386 (Σ12 tickets), activos 4 (1 atrasados), agotados 1 (12 bajos), entrega 47 min; todos coinciden con el estado | 361 |
+| DSH-02 | REG | EJECUTADA | REGRESIÓN APROBADA | orden util/q/m verificada contra prodStats(30 d) para 23 productos; 5 Estrella + 5 Bajo rendimiento (ranking por utilidad estable) | 267 |
+| DSH-03 | REG | EJECUTADA | REGRESIÓN APROBADA | svg «Ventas diarias por sucursal»: 3 polylines × 14 puntos (3 sucursales), leyenda Herrera/Naco/Villa Mella | 191 |
+| DSH-04 | DEF | EJECUTADA | OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN | recorte u omisión en «Atención ahora»: alertas existentes: 1 agotado(s) + 12 stock bajo + 1 atrasado(s) = 14; mostradas: 2 (slice(0,8) en l. 306) | 183 |
+| RPT-01 | REG | EJECUTADA | REGRESIÓN APROBADA | 5/5 períodos: hoy=2386, ayer=10676, 7d=73294, mes=338162, mesant=173662; el KPI siempre cuadra con la suma del estado en el rango calendario | 325 |
+| RPT-02 | REG | EJECUTADA | REGRESIÓN APROBADA | «7 días»: Todas=73294; b1+b2+b3=73294 (coinciden); tabla de cierre con 3 filas consistentes | 315 |
+| RPT-03 | REG | EJECUTADA | REGRESIÓN APROBADA | Resumen «Ventas de hoy» = Reportes «Ventas (ITBIS incluido)» (hoy) = RD$ 2386 | 238 |
+| RPT-04 | REG | EJECUTADA | REGRESIÓN APROBADA | 7d: ITBIS RD$ 11180=Σ itbis, neta RD$ 62114; CSV 618 líneas = 617 ítems + cabecera, 617 líneas con 10 campos; Σ total_linea=73294; réplica csvOf idéntica | 201 |
+
+## Observaciones pendientes de confirmación
+
+| ID | Resultado en esta ejecución |
+|---|---|
+| DSH-04 | reproducida |
+
+
+===== RESULTADO ORIGINAL: DulcePan_trabajo/qa/results/PARTE_6_D_REPORTES_PERSISTENCIA.md =====
+
+# Resultados PARTE_6_D_REPORTES_PERSISTENCIA
+
+Comando: `node qa/run.js --only=RPT-05,RPT-06,PER-01,PER-02 --out=PARTE_6_D_REPORTES_PERSISTENCIA --results-dir=/tmp/rd2`
+Fecha: 2026-12-01T03:32:43.801Z · Reloj: 2026-11-30T10:00:00-04:00 · Zona: America/Santo_Domingo
+Versiones: Node v20.20.2 · Playwright 1.56.1 · Chromium 141.0.7390.37
+Integridad: sin cambios
+
+| Etiqueta | Casos |
+|---|---:|
+| DEFECTO NO REPRODUCIDO | 1 |
+| OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN | 1 |
+| REGRESIÓN APROBADA | 2 |
+
+| ID | Tipo | Ejecución | Etiqueta | Detalle | ms |
+|---|---|---|---|---|---:|
+| RPT-05 | DEF | EJECUTADA | DEFECTO NO REPRODUCIDO | rango verificado: KPI mesant=RD$ 173662 ([1 oct,1 nov) exacto), KPI mes=RD$ 338162 ([1 nov,1 dic)); ambos suman el total de la semilla (RD$ 511824); tabla con días 2026-10-31…2026-10-16 (16 días con ventas); días 1–15/10 sin ventas = ausencia de la semilla (genera desde 16/10), no truncado del rango | 537 |
+| RPT-06 | DEF | EJECUTADA | OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN | Σ formas de pago=2494 (Σ total+fee); KPI Ventas=2394 (Σ total); KPI Delivery cobrado=100 (Σ fee); venta DP: total=8 fee=100 pay=Efectivo — relación exacta: formas de pago = Ventas + Delivery (etiquetado «aparte»); total y fee no se tratan como la misma magnitud | 795 |
+| PER-01 | REG | EJECUTADA | REGRESIÓN APROBADA | venta RD$ 8 (p01) por interfaz; tras reload: sales 1850→1851, stock b1.p01 39→38, rol=dueno y pestaña=Caja restauradas; estado idéntico | 444 |
+| PER-02 | REG | EJECUTADA | REGRESIÓN APROBADA | esquema verificado tras el primer guardado: 12 claves de primer nivel exactas; 3 sucursales {id,name,size}; 23 productos {id,name,cat,price,cost,min,w}; stock[b][p] numérico (69 celdas); 8 clientes; ventas con {id,ts,branch,items[],total,discount,fee,itbis,pay,cust,ch}; orders/moves/msgs arrays; cnt {sale,order}; drivers; ui {role,branch,tab}; v=1 | 194 |
+
+## Observaciones pendientes de confirmación
+
+| ID | Resultado en esta ejecución |
+|---|---|
+| RPT-06 | no reproducida en esta ejecución |

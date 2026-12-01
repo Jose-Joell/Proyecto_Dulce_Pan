@@ -1,0 +1,21 @@
+2026-11-30T21:16:19Z
+780dda269faca935f39b7070ae4c38f81124fc40167ba3c1727a3aa599ac76db  /home/claude/base09.qKRT/DulcePan_trabajo/qa/run.js
+06247fe71e13398560f98c362cd51505c934142f7692aa7c63cb9371dc2f3a88  /home/claude/insp_cdn08.MxWg/x/DulcePan_trabajo/qa/run.js
+/home/claude/base09.qKRT/DulcePan_trabajo/qa/run.js:48
+    if (!m) throw new Error('Argumento no reconocido: ' + argv[i]);
+            ^
+
+Error: Argumento no reconocido: /home/claude/base09.qKRT/DulcePan_trabajo/qa/run.js
+    at parseArgs (/home/claude/base09.qKRT/DulcePan_trabajo/qa/run.js:48:19)
+    at Object.<anonymous> (/home/claude/base09.qKRT/DulcePan_trabajo/qa/run.js:57:14)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Module.require (node:internal/modules/cjs/loader:1527:12)
+    at require (node:internal/modules/helpers:147:16)
+    at /home/claude/insp_cdn08.MxWg/x/DulcePan_trabajo/qa/evidence/PARTE_3_4/conciliacion/02_comparar_clasificadores.js:4:57
+
+Node.js v22.23.5
+codigo_salida=1

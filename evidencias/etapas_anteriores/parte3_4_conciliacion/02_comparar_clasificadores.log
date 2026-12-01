@@ -1,0 +1,8 @@
+2026-11-30T21:16:29Z
+780dda269faca935f39b7070ae4c38f81124fc40167ba3c1727a3aa599ac76db  /home/claude/base09.qKRT/DulcePan_trabajo/qa/run.js
+06247fe71e13398560f98c362cd51505c934142f7692aa7c63cb9371dc2f3a88  /home/claude/insp_cdn08.MxWg/x/DulcePan_trabajo/qa/run.js
+combinaciones: 32; sin cambios: 30; cambiadas: 2
+  DEF/PASS/porConfirmar: «DEFECTO NO REPRODUCIDO» -> «OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN» + «no reproducida en esta ejecución»
+  DEF/FAIL/porConfirmar: «DEFECTO REPRODUCIDO (por confirmar)» -> «OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN» + «reproducida»
+tipo desconocido rechazado en ambos; requiereAtencion() sin cambios: OK
+codigo_salida=0

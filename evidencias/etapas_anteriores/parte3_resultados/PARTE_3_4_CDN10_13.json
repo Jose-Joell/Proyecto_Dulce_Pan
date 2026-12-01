@@ -1,0 +1,87 @@
+{
+  "comando": "node qa/run.js --only=CDN-10,CDN-11,CDN-12,CDN-13 --out=PARTE_3_4_CDN10_13",
+  "fecha": "2026-11-30T21:10:22.153Z",
+  "reloj": "2026-11-30T10:00:00-04:00",
+  "zona": "America/Santo_Domingo",
+  "versiones": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "playwrightVia": "require(\"playwright\")",
+    "chromium": "158.0.8127.36"
+  },
+  "aplicacion": {
+    "url": "file:///home/claude/insp_cdn08.MxWg/x/DulcePan_trabajo/dulcepan/index.html",
+    "esOriginal": true
+  },
+  "integridad": {
+    "ok": true,
+    "inicio": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    },
+    "fin": {
+      "dulcepan/index.html": "47ec2b716534fd2b08be68d278a580d33368fc8ad410d0fd5a7785ba9bb5d0a6",
+      "dulcepan/README.md": "e8536103fe65df047eaa259c2a08ed8f7a23b7d05f3e0ba05e05084abc78a292",
+      "proyecto_original/dulcepan-proyecto.zip": "d98d3f268bf1dfe905595b5c7ca375b0fa6a14d503c314389f09095d0c3cc406",
+      "qa/PLAN_ETAPA_2A.md": "cf4f5e3fb8889d9c3bdb9d3d7d808373a1604df15c5f8a13d3aafb1d6110dd6d"
+    }
+  },
+  "conteo": {
+    "DEFECTO REPRODUCIDO": 2,
+    "OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN": 2
+  },
+  "resultados": [
+    {
+      "id": "CDN-10",
+      "tipo": "DEF",
+      "titulo": "Estado parcial {v:1,branches:[],products:[]}: la app debe arrancar utilizable",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; H-08; load (l. 205); A.D.1 #24",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "Esperado: sin pageerror y #view con contenido. Observado: pageerror=[\"Cannot read properties of undefined (reading 'role')\"]; console.error=0; #view=0 caracteres; botones de #nav=0; opciones de #roleSel=0",
+      "ms": 892
+    },
+    {
+      "id": "CDN-11",
+      "tipo": "DEF",
+      "titulo": "Dos pestañas: A vende y B vende; deben persistir 2 ventas nuevas",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; H-08, F-4; A.D.1 #22",
+      "porConfirmar": false,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "DEFECTO REPRODUCIDO",
+      "detalle": "Esperado: 2 ventas nuevas persistidas. Observado: base=1850 ventas; tras A=1851; tras B=1851; nuevas persistidas=1 (tras recargar A=1); id venta A=1851, id venta B=1851; registro de venta A presente al final=false; producto p01 en b1: stock 39 → 38 → 38; pageerror=0; console.error=0",
+      "ms": 716
+    },
+    {
+      "id": "CDN-12",
+      "tipo": "DEF",
+      "titulo": "La carga inicial persiste la semilla",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; F-4; A.D.1 #1; ningún documento aprobado lo exige",
+      "porConfirmar": true,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN",
+      "observacion": "reproducida",
+      "detalle": "Esperado (por confirmar): semilla persistida en la carga. Observado: getItem tras goto=null; 1 s después=null; tras la primera acción=estado v=1 guardado; pageerror=0; console.error=0",
+      "ms": 1203
+    },
+    {
+      "id": "CDN-13",
+      "tipo": "DEF",
+      "titulo": "Un estado con v distinto de 1 no debe sobrescribirse en silencio al primer guardado",
+      "archivo": "carga-roles.test.js",
+      "fuente": "Plan §9.1; F-4; load y save (l. 205-207)",
+      "porConfirmar": true,
+      "ejecucion": "EJECUTADA",
+      "etiqueta": "OBSERVACIÓN PENDIENTE DE CONFIRMACIÓN",
+      "observacion": "reproducida",
+      "detalle": "Esperado (por confirmar): valor original conservado o respaldado. Observado: antes de la acción: valor v=2 intacto; después: dulcepan.v1 tiene v=1, igual al original=false; claves en localStorage=[\"dulcepan.v1\"]; claves con la marca original=[]; #banner antes=«Datos de ejemplo guardados solo en este navegador. Cambia la Vista para ver cada rol. Botón Datos para restaurar o empezar limpio. Entendido»; #banner después=«Datos de ejemplo guardados solo en este navegador. Cambia la Vista para ver cada rol. Botón Datos para restaurar o empezar limpio. Entendido»; #toast=«»; #modal=«»; pageerror=0; console.error=0",
+      "ms": 213
+    }
+  ]
+}
