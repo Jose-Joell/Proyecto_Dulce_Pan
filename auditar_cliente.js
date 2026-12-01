@@ -10,7 +10,7 @@ const { spawn } = require('node:child_process');
 const { pathToFileURL } = require('node:url');
 
 const ROOT = __dirname;
-const HTML = path.join(ROOT, 'DulcePan_Cliente_v1.html');
+const HTML = path.join(ROOT, 'versiones_anteriores', 'index', 'DulcePan_Cliente_v1.html');
 const KEY = 'dulcepan.v1';
 const EXPECTED_BASELINE_HASH = 'e996572585f8c3b1f7a6e9e987fa0db7df36821d4e0f06cab49a00be7699566c';
 const EXPECTED_SECTORS = [
@@ -315,8 +315,8 @@ async function main() {
     const resources = await evaluate(`(()=>({images:[...document.images].map(x=>({complete:x.complete,width:x.naturalWidth})),icon:!!document.querySelector('link[rel="icon"]')&&document.querySelector('link[rel="icon"]').href.startsWith('data:image/')}))()`);
     check('Logo e icono se cargan localmente', resources.images.every(image => image.complete && image.width > 0) && resources.icon);
     check('Sin errores JavaScript de navegador', errors.length === 0, errors.join(' | '));
-    const originalHash = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'DulcePan_Frontend_Final.html'))).digest('hex');
-    const backupHash = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'DulcePan_Frontend_Final_backup.html'))).digest('hex');
+    const originalHash = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'versiones_anteriores', 'index', 'DulcePan_Frontend_Final.html'))).digest('hex');
+    const backupHash = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'versiones_anteriores', 'index', 'DulcePan_Frontend_Final_backup.html'))).digest('hex');
     check('HTML oficial conserva su hash recibido', originalHash === EXPECTED_BASELINE_HASH);
     check('Backup conserva el hash original', backupHash === EXPECTED_BASELINE_HASH);
 

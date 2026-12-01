@@ -2,10 +2,10 @@
 
 ## Entrega
 
-- `DulcePan_Frontend_Integrado_v1.html`: copia de trabajo independiente del frontend oficial, con el portal de cliente integrado en la aplicación principal.
+- `versiones_anteriores/index/DulcePan_Frontend_Integrado_v1.html`: versión integrada previa, conservada como referencia histórica.
 - `auditar_integracion_cliente.js`: auditor autónomo que utiliza Node.js y Microsoft Edge headless en un perfil temporal.
 - `DulcePan_Frontend_Integrado_v1_distribucion.zip`: paquete completo con el proyecto y sus recursos, más el manifiesto SHA-256 actualizado.
-- `DulcePan_Frontend_Final.html`, `DulcePan_Frontend_Final_backup.html`, `DulcePan_Cliente_v1.html`, recursos visuales y ZIP previo se conservaron sin cambios.
+- `versiones_anteriores/index/` conserva `DulcePan_Frontend_Final.html`, su backup, `DulcePan_Cliente_v1.html` y la integración v1. Los recursos visuales y ZIP previo se conservaron sin cambios.
 
 El HTML oficial y el backup conservan el SHA-256 original `e996572585f8c3b1f7a6e9e987fa0db7df36821d4e0f06cab49a00be7699566c`. La referencia independiente del portal sigue disponible; no se cargan iframes ni se redirige a otro HTML.
 

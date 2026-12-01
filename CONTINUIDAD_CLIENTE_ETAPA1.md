@@ -2,12 +2,12 @@
 
 ## Entrega
 
-- `DulcePan_Cliente_v1.html`: aplicación basada en el HTML final oficial; el portal incluye catálogo y carrito de cliente.
-- `DulcePan_Frontend_Final_backup.html`: copia exacta del HTML oficial anterior a los cambios.
+- `versiones_anteriores/index/DulcePan_Cliente_v1.html`: aplicación basada en el HTML final oficial; se conserva como referencia histórica.
+- `versiones_anteriores/index/DulcePan_Frontend_Final_backup.html`: copia exacta del HTML oficial anterior a los cambios.
 - `auditar_cliente.js`: auditor independiente que usa Node.js y Microsoft Edge instalados; no requiere paquetes adicionales.
 - `DulcePan_Cliente_v1_distribucion.zip`: distribución completa creada en la entrega inicial. Se dejó intacta durante esta ampliación, tal como se solicitó; por tanto, no contiene la versión actualizada del auditor ni esta actualización documental.
 
-El HTML oficial `DulcePan_Frontend_Final.html` y sus recursos originales no se modificaron. Se volvió a comprobar que tanto el HTML oficial como `DulcePan_Frontend_Final_backup.html` tienen el SHA-256 `e996572585f8c3b1f7a6e9e987fa0db7df36821d4e0f06cab49a00be7699566c`. El HTML conserva su favicon y logos embebidos como data URI, y el ZIP mantiene además los PNG originales en `logo/`.
+El HTML oficial previo `versiones_anteriores/index/DulcePan_Frontend_Final.html` y sus recursos originales no se modificaron. Se volvió a comprobar que tanto ese HTML como su backup tienen el SHA-256 `e996572585f8c3b1f7a6e9e987fa0db7df36821d4e0f06cab49a00be7699566c`. El HTML conserva su favicon y logos embebidos como data URI, y el ZIP mantiene además los PNG originales en `logo/`.
 
 ## Cambios funcionales
 

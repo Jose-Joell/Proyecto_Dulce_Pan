@@ -2,7 +2,7 @@
 
 > **Este documento solo especifica. No existe backend, base de datos ni API.** La aplicación guarda todo en `localStorage` (clave `dulcepan.v1`) y no hace llamadas a ningún servidor. Los contratos son una propuesta para acordar con quien desarrolle el backend (DEC-03 y DEC-04).
 
-Base del análisis: el script principal de `DulcePan_Frontend_Final.html` (idéntico al del HTML rediseñado recibido), el *Registro de Decisiones de la Etapa 2* v1.1 y el *Documento Maestro* v1.
+Base del análisis: el script principal de `versiones_anteriores/index/DulcePan_Frontend_Final.html` (idéntico al del HTML rediseñado recibido), el *Registro de Decisiones de la Etapa 2* v1.1 y el *Documento Maestro* v1.
 
 ## 0. Cómo leer este documento
 

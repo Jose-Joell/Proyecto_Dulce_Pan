@@ -8,10 +8,10 @@ Fecha: 1 de diciembre de 2026.
 
 | Archivo | SHA-256 |
 |---|---|
-| Recibido (`version_anterior/DulcePan_Redisenado_Final.html`), sin cambios | `f53358f073218b77dc9b401a765fca35a75560a21cbb032666d562d7667f1235` |
-| Cierre antes del logo (`version_anterior/DulcePan_Frontend_Final_sin_logo.html`) | `40f03e6a8c8f2d7db2c5a50c6c57fc8ce9c9e381aa2cc2cbe5e10e836244c080` |
-| Con logo, antes de 1.2 (`version_anterior/DulcePan_Frontend_Final_con_logo.html`) | `239ab730a07ed98c8997968cf02d6474ca5ee748ad237bc933e4b01195dd2e00` |
-| `DulcePan_Frontend_Final.html` (actual) | `e996572585f8c3b1f7a6e9e987fa0db7df36821d4e0f06cab49a00be7699566c` |
+| Recibido (`versiones_anteriores/index/DulcePan_Redisenado_Final.html`), sin cambios | `f53358f073218b77dc9b401a765fca35a75560a21cbb032666d562d7667f1235` |
+| Cierre antes del logo (`versiones_anteriores/index/DulcePan_Frontend_Final_sin_logo.html`) | `40f03e6a8c8f2d7db2c5a50c6c57fc8ce9c9e381aa2cc2cbe5e10e836244c080` |
+| Con logo, antes de 1.2 (`versiones_anteriores/index/DulcePan_Frontend_Final_con_logo.html`) | `239ab730a07ed98c8997968cf02d6474ca5ee748ad237bc933e4b01195dd2e00` |
+| HTML oficial previo (`versiones_anteriores/index/DulcePan_Frontend_Final.html`) | `e996572585f8c3b1f7a6e9e987fa0db7df36821d4e0f06cab49a00be7699566c` |
 
 **Cambios sobre el HTML recibido:** el ajuste de legibilidad de esta sección, el logo (1.1) y el modo oscuro con los estados de pedido (1.2).
 

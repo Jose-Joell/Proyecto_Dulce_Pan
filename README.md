@@ -11,7 +11,7 @@ Prototipo académico de gestión para una panadería con sucursales. HTML, CSS y
 
 ## Cómo abrir
 
-Abre `DulcePan_Frontend_Final.html` con doble clic. No requiere instalación ni servidor. Los enlaces a WhatsApp y Maps necesitan internet. Se probó en Chromium.
+Abre `DulcePan_Frontend_Integrado_v2.html` con doble clic. Es la versión vigente y el único HTML de la raíz. No requiere instalación ni servidor. Los enlaces a WhatsApp y Maps necesitan internet. Se probó en Chromium.
 
 ## Prueba rápida
 
@@ -32,13 +32,14 @@ No uses dos pestañas a la vez: se pueden perder ventas (CDN-11).
 
 | Ruta | Contenido |
 |---|---|
-| `DulcePan_Frontend_Final.html` | Aplicación final |
+| `DulcePan_Frontend_Integrado_v2.html` | Aplicación vigente: frontend principal con portal de cliente y etapa 2 |
 | `CIERRE_FINAL_DULCEPAN.md` | Validación, consolidación, defectos y pendientes |
 | `ESPECIFICACION_BACKEND_BASE_DATOS.md` | Inventario funcional, modelo, API preliminar, mapa, migración y decisiones |
-| `version_anterior/` | HTML rediseñado recibido y versiones previas (sin logo y con logo) |
+| `versiones_anteriores/index/` | Versiones HTML históricas, backups y referencias de auditoría; no son la aplicación vigente |
 | `logo/` | Espiga y nombre del logo en PNG transparente |
 | `qa/` | Pruebas de la Parte 7, resultados y comparación de la Parte 8 |
 | `evidencias/` | Capturas del cierre y documentos de etapas anteriores |
+| `SHA256SUMS.txt` | Hashes SHA-256 de los archivos del proyecto, excepto el propio manifiesto |
 
 La prueba `qa/responsive-a11y.test.js` no se ejecuta sola: va en `qa/tests/` de la infraestructura QA de la Etapa 2A (no incluida) y se lanza con `node qa/run.js --only=<IDs>` sobre una copia en `qa/work/`, indicada en `DULCEPAN_URL`.
 
